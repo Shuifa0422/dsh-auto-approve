@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Auto approve",
+    "description": "Adds a fourth, session-only permission mode, Auto approve (自动审批), to the permission picker. It keeps the workspace-write sandbox but automatically grants every approval request, so no confirmation dialog is shown. The default stays Workspace write; switch manually in the permission picker and the mode applies only to the current session. Switching back or starting a new session restores normal approval."
+  }
+}
